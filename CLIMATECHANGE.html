@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Save Today, Survive Tomorrow</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f1f2ed;
+    font-size: 20px;
+}
+
+/* NAV */
+nav {
+    background: #0c3c01;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav button {
+    color: white;
+    border: none;
+    margin: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 20px;
+    padding: 10px 18px;
+    border-radius: 8px;
+}
+
+/* BUTTON COLORS */
+.home-btn { background: #444; }
+.climate-btn { background: #d62828; }
+.deforestation-btn { background: #2a9d8f; }
+.water-btn { background: #0077b6; }
+.contact-btn { background: #6a4c93; }
+
+nav button:hover {
+    transform: scale(1.1);
+    opacity: 0.9;
+}
+
+/* SECTIONS */
+section {
+    display: none;
+    padding: 60px 20px;
+    min-height: 100vh;
+}
+
+.active {
+    display: block;
+}
+
+/* PAGE BACKGROUNDS */
+#home {
+    background: linear-gradient(rgba(12,60,1,0.85), rgba(12,60,1,0.85)),
+                url('HOME.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+#climate {
+    background-color: #ffd6d6;
+}
+
+#deforestation {
+    background-color: #d8f3dc;
+}
+
+#water {
+    background-color: #dbeafe;
+}
+
+#contacts {
+    background-color: #efe1ff;
+}
+
+/* HERO TEXT */
+#home h1 {
+    font-size: 60px;
+}
+
+#home p {
+    max-width: 1000px;
+}
+
+/* CARDS */
+.card {
+    background: white;
+    max-width: 900px;
+    margin: 30px auto;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+/* CAUSE EFFECT */
+.cause {
+    background: #a2ac82;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.effect {
+    background: #5b6d49;
+    color: white;
+    padding: 12px;
+    margin-top: 5px;
+    border-radius: 5px;
+}
+
+.real {
+    background: #0c3c01;
+    color: white;
+    padding: 12px;
+    margin-top: 5px;
+    border-radius: 5px;
+}
+
+/* TITLES */
+h1, h2 {
+    text-align: center;
+}
+</style>
+
+<script>
+function showSection(id) {
+    document.querySelectorAll("section").forEach(sec => {
+        sec.style.display = "none";
+    });
+    document.getElementById(id).style.display = "block";
+}
+</script>
+
+</head>
+
+<body>
+
+<nav>
+<button class="home-btn" onclick="showSection('home')">Home</button>
+<button class="climate-btn" onclick="showSection('climate')">Climate</button>
+<button class="deforestation-btn" onclick="showSection('deforestation')">Deforestation</button>
+<button class="water-btn" onclick="showSection('water')">Water</button>
+<button class="contact-btn" onclick="showSection('contacts')">Contact</button>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="active">
+<h1>Save Today,<br>Survive Tomorrow</h1>
+<p>
+Environmental problems are not just global issues, they directly affect our daily lives, our health, our safety, and our future.
+By understanding the causes, effects, and real-life consequences of these problems, we can make better decisions and take meaningful actions to protect our planet.
+</p>
+</section>
+
+<!-- CLIMATE -->
+<section id="climate">
+<h1>Climate Change</h1>
+
+<div class="card">
+<img src="RISINGGLOBAL.jpg">
+<div class="card-content">
+<h2>Rising Global Temperature</h2>
+<div class="cause"><b>Cause:</b> Greenhouse gases increase heat in the atmosphere.</div>
+<div class="effect"><b>Effect:</b> Ice melts and heatwaves intensify.</div>
+<div class="real"><b>Real Life:</b> People suffer from extreme heat and power outages.</div>
+</div>
+</div>
+
+<div class="card">
+<img src="extremeweather.jpg">
+<div class="card-content">
+<h2>Extreme Weather Events</h2>
+<div class="cause"><b>Cause:</b> Climate imbalance disrupts weather patterns.</div>
+<div class="effect"><b>Effect:</b> Stronger storms and floods.</div>
+<div class="real"><b>Real Life:</b> Families lose homes and evacuate.</div>
+</div>
+</div>
+
+</section>
+
+<!-- DEFORESTATION -->
+<section id="deforestation">
+<h1>Deforestation</h1>
+
+<div class="card">
+<img src="1234.jpg">
+<div class="card-content">
+<h2>Illegal Logging</h2>
+<div class="cause"><b>Cause:</b> Trees cut without regulation.</div>
+<div class="effect"><b>Effect:</b> Habitat destruction.</div>
+<div class="real"><b>Real Life:</b> Landslides and flooding increase.</div>
+</div>
+</div>
+
+<div class="card">
+<img src="forestfire.jpg">
+<div class="card-content">
+<h2>Forest Fires</h2>
+<div class="cause"><b>Cause:</b> Heat and human negligence.</div>
+<div class="effect"><b>Effect:</b> Forest destruction and smoke.</div>
+<div class="real"><b>Real Life:</b> Respiratory diseases increase.</div>
+</div>
+</div>
+
+</section>
+
+<!-- WATER -->
+<section id="water">
+<h1>Water Issues</h1>
+
+<div class="card">
+<img src="waterpollution.jpg">
+<div class="card-content">
+<h2>Water Pollution</h2>
+<div class="cause"><b>Cause:</b> Waste dumped in water.</div>
+<div class="effect"><b>Effect:</b> Unsafe water.</div>
+<div class="real"><b>Real Life:</b> People get sick.</div>
+</div>
+</div>
+
+<div class="card">
+<img src="overuse.jpg">
+<div class="card-content">
+<h2>Water Scarcity</h2>
+<div class="cause"><b>Cause:</b> Overuse of water.</div>
+<div class="effect"><b>Effect:</b> Shortages.</div>
+<div class="real"><b>Real Life:</b> Long lines for water.</div>
+</div>
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contacts">
+<h1>Contact Us</h1>
+<p style="text-align:center;">
+📍 Guimba, Philippines<br><br>
+📧 hahahaha@gmail.com<br><br>
+📞 09123456789
+</p>
+</section>
+
+</body>
+</html>
